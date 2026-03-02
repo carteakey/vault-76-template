@@ -1,0 +1,12 @@
+# Personal content
+*.excalidraw
+.obsidian/workspace*.json
+.obsidian/todoist-token
+.obsidian/graph.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep folder structure but ignore content
+# Remove this if you want to track notes
