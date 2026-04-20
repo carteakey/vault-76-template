@@ -8,5 +8,7 @@
 .DS_Store
 Thumbs.db
 
-# Keep folder structure but ignore content
-# Remove this if you want to track notes
+# Common dev cruft
+backups/
+__pycache__/
+*.pyc

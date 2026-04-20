@@ -15,7 +15,10 @@ ALL SYSTEMS NOMINAL
 - **Pick the system. Use it for 6 months. Then evaluate.** The urge to experiment in parallel is the same OCD that had todos spread across 3 apps. Don't.
 - **Not every thought needs to be captured.** If it's important, it'll come back. If it doesn't come back, it wasn't important. The best notes are the ones that survive without you chasing them.
 - **Write weekly todos from scratch.** Don't look at last week. If you can't remember it, drop it.
-- **You don't need PKM enlightenment.** You're tinkering, not building a second brain. Occasionally it improves your thinking. That's enough.
+- **Keep the vault lean.** Root stays nearly empty, inbox stays small, repos stay outside, and unresolved junk gets archived once instead of breeding new folders.
+- **Stop reorganizing it and just use it.**
+- **You don't need PKM enlightenment.** Occasionally it improves your thinking. That's enough.
+- **Run a tight ship.** If something doesn't hold value today, get rid of it. You can likely find it if you need it that badly.
 - **If you genuinely want to try Steph's no-folder approach — full migration, not a side experiment.**
 
 ---

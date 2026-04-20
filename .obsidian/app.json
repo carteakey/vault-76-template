@@ -2,7 +2,7 @@
   "readableLineLength": false,
   "promptDelete": false,
   "alwaysUpdateLinks": true,
-  "attachmentFolderPath": "1. system 📊/attachments",
+  "attachmentFolderPath": "1. system/attachments",
   "showUnsupportedFiles": true,
   "pdfExportSettings": {
     "includeName": true,

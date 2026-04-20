@@ -1,6 +1,6 @@
 {
-  "cssTheme": "Terminal",
-  "theme": "obsidian",
+  "cssTheme": "Minimal",
+  "theme": "system",
   "interfaceFontFamily": "",
-  "textFontFamily": "JetBrains Mono"
+  "textFontFamily": ""
 }

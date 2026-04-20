@@ -1,35 +1,40 @@
 # Vault 76 — Obsidian Template
 
-A personal knowledge management vault template. Numbered folders mirror a natural workflow from capture to archive.
+A personal knowledge management vault template. Numbered folders mirror a natural workflow from capture to archive. Folder icons are managed via the [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) plugin — no emojis in folder names.
 
 ## Structure
 
 ```
 vault-76/
-├── 0. inbox 📥        # Quick capture, daily notes, clippings
-├── 1. system 📊       # Templates, scripts, mental models, attachments
-├── 2. knowledge 🧠    # Learning, reference, articles, snippets
-├── 3. projects 🚀     # Active work, side projects, homelab
-├── 4. career 💼       # Jobs, interviews, experience, question banks
-├── 5. finance 💰      # Budgeting, investing, taxes, credit cards
-├── 6. personal 👤     # Health, hobbies, home, media, self
-├── 7. archive 📦      # Completed/inactive content
-└── 8. config ⚙️       # Vault settings, plugin notes, setup docs
+├── 0. inbox        # Quick capture, clippings, items to process
+├── 1. system       # Templates, scripts, mental models, attachments
+├── 2. knowledge    # Learning, reference, articles, snippets
+├── 3. projects     # Active work, side projects, homelab
+├── 4. career       # Jobs, interviews, experience, question banks
+├── 5. finance      # Budgeting, investing, taxes, credit cards
+├── 6. personal     # Health, hobbies, home, media, self
+├── 7. archive      # Completed/inactive content
+└── 8. config       # Vault settings, plugin notes, setup docs
 ```
 
-## Plugins
+## Suggested Plugins
 
-- **Obsidian Git** — auto backup to GitHub
-- **Excalidraw** — diagrams and sketches
-- **Kanban** — project boards
-- **Tasks** — task management with due dates
-- **Homepage** — opens Welcome, Overseer.md on launch
-- **Notebook Navigator** — file explorer alternative
-- **Meld Encrypt** — encrypt sensitive notes
+Install these from Obsidian's Community Plugins browser:
+
+| Plugin | Purpose |
+|---|---|
+| **Obsidian Git** | Auto backup / sync to GitHub |
+| **Excalidraw** | Diagrams and sketches |
+| **Tasks** | Task management with due dates |
+| **Homepage** | Opens `Welcome, Overseer.md` on launch |
+| **Meld Encrypt** | Encrypt sensitive notes |
+| **Terminal** | Shell terminal inside Obsidian |
+
+> Not included in the config by default: **Kanban**, **Notebook Navigator** — add if you prefer a board/file-explorer alternative view.
 
 ## Theme
 
-Terminal (dark) — fits the Vault 76 aesthetic.
+Minimal (system mode) — works in both light and dark.
 
 ## Philosophy
 

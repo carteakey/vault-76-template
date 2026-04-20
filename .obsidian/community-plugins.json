@@ -1,10 +1,9 @@
 [
   "meld-encrypt",
   "obsidian-excalidraw-plugin",
-  "obsidian-kanban",
-  "notebook-navigator",
   "obsidian-git",
   "obsidian-importer",
   "obsidian-tasks-plugin",
-  "homepage"
+  "homepage",
+  "terminal"
 ]
