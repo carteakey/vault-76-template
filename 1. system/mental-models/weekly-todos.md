@@ -1,10 +1,14 @@
 # Weekly Todos
 
-One weekly note. Write todos for the week. Add more during the week.
+Do the weekly review in `TODO.md`, not in a separate running backlog.
 
-If something doesn't get done — roll it over or drop it.
+Process:
+- Check `8. config/Goals.md`
+- Check `8. config/Backlog.md`
+- Rewrite `TODO.md` sections: `Now`, `This Week`, and `Waiting`
+- If something doesn't survive the rewrite, drop it or demote it
 
-**Write from scratch without looking at last week.** If you can't remember a todo, it probably wasn't important enough to do.
+**Write from scratch.** If you can't remember a todo, it probably was not important enough to keep active.
 
 That's it.
 

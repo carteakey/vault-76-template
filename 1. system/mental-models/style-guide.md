@@ -7,8 +7,20 @@ Choose rules, write them down. Change them when needed — it's not a life commi
 
 - Use YYYY-MM-DD dates everywhere
 - Lowercase folder names
-- Folders get emojis at level 1 and 2
-- Keep weekly todos in a weekly note, written from scratch
+- Rewrite `TODO.md` from scratch during the weekly review
+- Obsidian holds notes; Apple Notes holds personal records and admin material
+
+## Vault operating philosophy
+
+- Keep root nearly empty: `TODO.md`, vault docs, and admin files only
+- Keep `0. inbox 📥` to three active buckets max: `quick-capture ⚡`, `clippings`, and `meeting-notes 🤝`
+- If it helps you think, write, connect ideas, or publish, it belongs in Obsidian
+- If it exists mainly so you can retrieve an exact detail later, it is a record and belongs in Apple Notes
+- Keep `8. config` for technical/system configuration only, not personal account inventories
+- Treat `1. system/mental-models/ideas/` as raw source material, not canonical vault policy
+- Use `7. archive/apple-notes-migration-YYYY-MM-DD/` as a temporary queue when moving records out of the vault
+- Keep repos and source-of-truth docs outside the vault; keep notes, decisions, plans, and references here
+- Do not keep a permanent graveyard; archive unresolved material once in `7. archive 📦` and move on
 
 ## On folders vs no-folders
 

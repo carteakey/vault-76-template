@@ -1,4 +1,4 @@
-# TODOs vs Bucket List
+# TODOs vs List
 
 ## The distinction
 
@@ -7,7 +7,7 @@
 - Lives in **Reminders**
 - You'd feel bad if it didn't get done this week/month
 
-**Bucket List** = something you *want* to experience before you die, no timeline.
+**List** = something you *want* to experience before you die, no timeline.
 - Aspirational, not actionable right now
 - Lives in **Obsidian**
 - Missing it this week changes nothing
@@ -25,5 +25,6 @@ Mixing them poisons both.
 
 ## Related
 
-- Goals (yearly/quarterly) → `6. personal/goals/`
+- Goals (yearly/quarterly) → `8. config/Goals.md`
+- Someday/maybe items → `8. config/Backlog.md`
 - Wishlist (things to buy) → Reminders > Shopping
