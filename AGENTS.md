@@ -14,6 +14,9 @@ This repo is a starter template for an Obsidian wiki, not a live personal vault.
 - Apple Notes is for personal records and admin material.
 - Reminders is for actionable tasks.
 - `8. config` is for technical/system configuration only.
+- Notes carry `authored_by: human | ai-assisted | ai-generated` (omitted = unclassified). Agents never set `human` on the user's behalf.
+- The vault is the single source of truth. LLM-maintained wikis live under `2. knowledge/wikis/<name>/` with their own `raw/` vs `wiki/` split; never copy vault notes into `raw/`.
+- Apple Notes imports land in `0. inbox/apple-notes/` and are triaged, never imported straight into numbered folders.
 - Do not reintroduce deprecated buckets like `apple-notes-loose` or `to-process`.
 
 ## What Belongs Here

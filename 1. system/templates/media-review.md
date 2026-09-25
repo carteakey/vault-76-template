@@ -4,6 +4,7 @@ type: movie/show/book
 rating:
 date: {{date:YYYY-MM-DD}}
 genre:
+authored_by: human
 ---
 
 # {{title}}
